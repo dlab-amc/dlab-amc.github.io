@@ -516,7 +516,7 @@ document.querySelectorAll('.seg').forEach(b=>b.addEventListener('click',()=>{ST.
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{ST.tab=b.dataset.tab;render();window.scrollTo(0,0);}));
 $('otype').addEventListener('change',e=>{ST.otype=e.target.value;render();});
 $('wmode').addEventListener('change',e=>{ST.wmode=e.target.value;render();});
-$('ref').addEventListener('toggle',()=>render());
+const refEl=$('ref');if(refEl)refEl.addEventListener('toggle',()=>render());
 $('ref2').addEventListener('toggle',()=>render());
 document.querySelectorAll('.step').forEach(b=>b.addEventListener('click',()=>{ST.tab=b.dataset.go;render();window.scrollTo(0,0);}));
 let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(render,120);});
