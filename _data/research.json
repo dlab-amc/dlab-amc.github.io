@@ -155,6 +155,22 @@
             "link": null,
             "IF": null,
             "patent_info": []
+          },
+          {
+            "_id": "237483d2-3efa-417a-be84-18cf83f1ff8d",
+            "category": "conference",
+            "title_eng": "Multimodal Biosignal Foundtaion Model for Intraopertive Clinical Prediction",
+            "title_kor": null,
+            "contents": "Jin J, Shin H. Multimodal Biosignal Foundtaion Model for Intraopertive Clinical Prediction. 19th International Conference on Biomedical Engineering. 2026 Dec 6-9; National University of Singapore; 2026.",
+            "authors_text": "Jin J, Shin H",
+            "date": "2026-12-06",
+            "journal_eng": null,
+            "journal_kor": null,
+            "conference_eng": "19th International Conference on Biomedical Engineering",
+            "conference_kor": null,
+            "link": null,
+            "IF": null,
+            "patent_info": []
           }
         ]
       },
@@ -890,6 +906,22 @@
             "IF": 18,
             "JIF": 2025,
             "patent_info": []
+          },
+          {
+            "_id": "a54b1fa9-119d-4ff0-8d43-ae8b3fa72c15",
+            "category": "conference",
+            "title_eng": "Artificial Intelligence Enables Automated Error Detection in Routine Clinical Chemistry Across Multiple Centers",
+            "title_kor": null,
+            "contents": "Choi Y, Kim M, You J, Park K, Kim H, Yu S, Shin S, Shin H, Kim S, Lee W, Chun S. Artificial Intelligence Enables Automated Error Detection in Routine Clinical Chemistry Across Multiple Centers. LMCE 2026. 2026 Oct 21-23; Grand Walkerhill Seoul; 2026.",
+            "authors_text": "Choi Y, Kim M, You J, Park K, Kim H, Yu S, Shin S, Shin H, Kim S, Lee W, Chun S",
+            "date": "2026-10-21",
+            "journal_eng": null,
+            "journal_kor": null,
+            "conference_eng": "LMCE 2026",
+            "conference_kor": null,
+            "link": null,
+            "IF": null,
+            "patent_info": []
           }
         ]
       },
@@ -1481,14 +1513,14 @@
             "category": "conference",
             "title_eng": "Revisiting the Obesity Paradox in Septic Patients with Aging and Chronic Disease: A Retrospective Study in Korea",
             "title_kor": "Revisiting the Obesity Paradox in Septic Patients with Aging and Chronic Disease: A Retrospective Study in Korea",
-            "contents": "Choi YE, Jung J, Shin H. Revisiting the Obesity Paradox in Septic Patients with Aging and Chronic Disease: A Retrospective Study in Korea. The 47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC. 2025 Jul 14-17; Copenhagen, Denmark; 2025.",
+            "contents": "Choi YE, Jung J, Shin H. Revisiting the Obesity Paradox in Septic Patients with Aging and Chronic Disease: A Retrospective Study in Korea. The 47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC). 2025 Jul 14-17; Copenhagen, Denmark; 2025.",
             "authors_text": "Choi YE, Jung J, Shin H",
             "date": "2025-07-14",
-            "journal_eng": "",
-            "journal_kor": "",
-            "conference_eng": "The 47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC",
-            "conference_kor": "The 47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC",
-            "link": "",
+            "journal_eng": null,
+            "journal_kor": null,
+            "conference_eng": "The 47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+            "conference_kor": "The 47th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+            "link": null,
             "IF": null,
             "patent_info": []
           }
@@ -1743,9 +1775,9 @@
           {
             "_id": "b584ca98-76ad-4961-9dad-29177bf62b06",
             "category": "conference",
-            "title_eng": "Self-Supervised Learning for Photoplethysmography Signal Quality Assessment",
+            "title_eng": "Self-Supervised Learning for Photoplethysmography Signal Quality Assessment: Model Development and Multi-Dataset External Validation",
             "title_kor": null,
-            "contents": "Kang J, Shin H. Self-Supervised Learning for Photoplethysmography Signal Quality Assessment. The 13th IFMBE Asian Pacific Conference on Medical & Biological Engineering. 2026 Nov 4-7; EXCO, Daegu, Republic of Korea; 2026.",
+            "contents": "Kang J, Shin H. Self-Supervised Learning for Photoplethysmography Signal Quality Assessment: Model Development and Multi-Dataset External Validation. The 13th IFMBE Asian Pacific Conference on Medical & Biological Engineering. 2026 Nov 4-7; EXCO, Daegu, Republic of Korea; 2026.",
             "authors_text": "Kang J, Shin H",
             "date": "2026-11-04",
             "journal_eng": null,
