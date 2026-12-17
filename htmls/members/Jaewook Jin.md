@@ -49,4 +49,6 @@ member:
     - Nam Y, Jin J, Shin H. Atomic Content Units for Electrocardiogram: A Common Representation Across Datasets. The 13th IFMBE Asian Pacific Conference on Medical & Biological Engineering. 2026 Nov 4-7; EXCO, Daegu, Republic of Korea; 2026.
     <!-- 3464bf15-9f7c-41a6-aa79-112b8961eac9 -->
     - Jin J, Lee S, Kim S, Shin H. MORPHEUS: A Multimodal Biosignal Foundation Model for Diverse Intraoperative Prediction Tasks. The 13th IFMBE Asian Pacific Conference on Medical & Biological Engineering. 2026 Nov 4-7; EXCO, Daegu, Republic of Korea; 2026.
+    <!-- 237483d2-3efa-417a-be84-18cf83f1ff8d -->
+    - Jin J, Shin H. Multimodal Biosignal Foundtaion Model for Intraopertive Clinical Prediction. 19th International Conference on Biomedical Engineering. 2026 Dec 6-9; National University of Singapore; 2026.
 --- 
