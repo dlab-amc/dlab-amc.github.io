@@ -111517,11 +111517,13 @@
     "authors_text": "강주현, 신항식",
     "title_kor": "Self-Supervised Learning for Photoplethysmography Signal Quality Assessment: Model Development and Multi-Dataset External Validation",
     "title_eng": "Self-Supervised Learning for Photoplethysmography Signal Quality Assessment: Model Development and Multi-Dataset External Validation",
+    "conference_kor": "울산대학교 종합학술대회",
     "conference_eng": "울산대학교 종합학술대회",
     "place_kor": "서울아산병원",
     "acknowledgements": "RS-2024-00423853",
-    "contents": "강주현, 신항식. Self-Supervised Learning for Photoplethysmography Signal Quality Assessment: Model Development and Multi-Dataset External Validation. 2026. 12. 9-9; 서울아산병원; 2026.",
+    "contents": "강주현, 신항식. Self-Supervised Learning for Photoplethysmography Signal Quality Assessment: Model Development and Multi-Dataset External Validation. 울산대학교 종합학술대회. 2026. 12. 9-9; 서울아산병원; 2026.",
     "state": "complete",
+    "certificate_link": "https://dlab-amc.ulsan.ac.kr/2026/12/09/best-paper-858e8f.html",
     "authors": [
       {
         "_id": "5fd4da55-6e2b-4776-999f-172029c3c1e1",
