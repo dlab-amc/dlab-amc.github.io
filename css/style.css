@@ -3,28 +3,28 @@
 
 @font-face {
   font-family: 'NanumSquare_acEB';
-  src: url('/dlab-amc.github.io/fonts/NanumSquare_acEB.ttf') format('truetype');
+  src: url('../fonts/NanumSquare_acEB.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
 
 @font-face {
   font-family: 'NanumSquare_acL';
-  src: url('/dlab-amc.github.io/fonts/NanumSquare_acL.ttf') format('truetype');
+  src: url('../fonts/NanumSquare_acL.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
 
 @font-face {
   font-family: 'NanumSquare_acR';
-  src: url('/dlab-amc.github.io/fonts/NanumSquare_acR.ttf') format('truetype');
+  src: url('../fonts/NanumSquare_acR.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
 
 @font-face {
   font-family: 'NanumSquare_acB';
-  src: url('/dlab-amc.github.io/fonts/NanumSquare_acB.ttf') format('truetype');
+  src: url('../fonts/NanumSquare_acB.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
@@ -555,25 +555,53 @@ ul.icons li:first-child {
 
 ul.featured-icons {
   cursor: default;
-  margin: -0.75em 0 0 0;
-  opacity: 0.35;
+  margin: 0 auto;
   overflow: hidden;
   position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 1.75em;
+  row-gap: 1.35em;
+  align-items: center;
+  justify-items: center;
+  max-width: 16.5em;
+  padding: 0;
+  list-style: none;
+  opacity: 1;
 }
 
 ul.featured-icons li {
-  display: block;
-  float: left;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  float: none;
   text-align: center;
-  width: 50%;
+  width: auto;
 }
 
-ul.featured-icons li .icon {
+ul.featured-icons .label {
+  display: none;
+}
+
+ul.featured-icons .featured-icon {
   display: inline-block;
-  font-size: 6.25em;
-  height: 1.25em;
-  line-height: 1.25em;
-  width: 1em;
+  font-size: 3.6em;
+  line-height: 1;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* 이전과 같은 외곽선, 더 얇고 정돈된 모던 라인 */
+  color: transparent !important;
+  -webkit-text-stroke: 1.6px var(--icon-stroke, #6f9aa1);
+  paint-order: stroke fill;
+}
+
+/* Avoid legacy .icon FontAwesome override */
+ul.featured-icons .featured-icon::before {
+  font-family: "Font Awesome 6 Free" !important;
+  font-weight: 900 !important;
 }
 
 ul.buttons {
@@ -1382,18 +1410,17 @@ a.mail:hover {
 }
 
 #banner {
-  background-attachment: scroll, scroll, scroll, fixed;
+  background-attachment: scroll, scroll, fixed;
   background-color: #645862;
   background-image:
     url('images/light-bl.svg'), url('images/light-br.svg'),
-    url('images/overlay.png'), url('../images/banner15.webp');
+    url('../images/main_image_261218.png');
   background-position:
     bottom left,
     bottom right,
-    top left,
     top center;
-  background-repeat: no-repeat, no-repeat, repeat, no-repeat;
-  background-size: 25em, 25em, auto, cover;
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-size: 25em, 25em, cover;
   color: white;
   cursor: default;
   padding: 6em 0;
@@ -1507,25 +1534,19 @@ body.index #main {
 /* CTA */
 
 #cta {
-  background-attachment: scroll, scroll, scroll, fixed;
-  background-color: #645862;
-  background-image:
-    url('images/light-tl.svg'), url('images/light-tr.svg'),
-    url('images/overlay.png'), url('../images/banner15.jpeg');
-  background-position:
-    top left,
-    top right,
-    top left,
-    bottom center;
-  background-repeat: no-repeat, no-repeat, repeat, no-repeat;
-  background-size: 25em, 25em, auto, cover;
-  color: white;
-  padding: 5em;
+  background: #f7f8fa;
+  border-top: 1px solid #d5dde5;
+  color: #333333;
+  padding: 4em 2em 3em;
   text-align: center;
 }
 
 #cta header {
-  margin-bottom: 2em;
+  margin-bottom: 0;
+}
+
+#cta a {
+  color: inherit;
 }
 
 /* Footer */
@@ -2003,7 +2024,7 @@ a.paperclick:hover {
   /* Adjust the right position as needed */
   bottom: 60px;
   /* Adjust the bottom position as needed */
-  background-color: #036166;
+  background-color: #656667;
   /* Button background color */
   color: #fff;
   /* Button text color */
@@ -2020,7 +2041,7 @@ a.paperclick:hover {
 }
 
 #upButton:hover {
-  background-color: #034b5e;
+  background-color: #4f5051;
   /* Button background color on hover */
 }
 
@@ -2089,54 +2110,89 @@ a.paperclick:hover {
 
 #cta {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  align-items: center;
+  gap: 3em;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  box-sizing: border-box;
 }
 
 #cta header {
-  width: 50%;
-  order: 2;
-  /* 변경된 부분 */
-  padding: 20px;
-  /* 글자 부분에 패딩 추가 */
-  color: #ffffff;
-  text-shadow:
-    -1px 0 #000,
-    0 1px #000,
-    1px 0 #000,
-    0 -1px #000;
-  height: 500px;
-
+  width: 100%;
+  max-width: 900px;
+  color: #333333;
+  text-shadow: none;
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
+  text-align: center;
 }
 
-#cta iframe {
-  width: 50%;
-  order: 1;
-  /* 변경된 부분 */
-  height: 500px;
+#cta header h2 {
+  margin-bottom: 2em;
+}
+
+#cta .cta-block {
+  margin-bottom: 2.5em;
+}
+
+#cta .cta-block:last-child {
+  margin-bottom: 0;
+}
+
+#cta .cta-block h3 {
+  margin-bottom: 0.6em;
+}
+
+#cta .cta-block p {
+  margin: 0;
+  line-height: 1.7;
+}
+
+#cta .logo-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1em 1.25em;
+  width: 100%;
+  max-width: 900px;
+}
+
+#cta .logo {
+  width: 260px;
+  height: auto;
+  margin: 0;
+}
+
+#cta .logo2 {
+  width: 140px;
 }
 
 @media (max-width: 768px) {
   #cta {
-    flex-direction: column;
-    /* 변경된 부분 */
+    gap: 2em;
+    padding: 3em 1.25em 2em;
   }
 
-  #cta header {
-    width: 100%;
-    padding: 20px;
-    /* 모바일 글자 부분에 패딩 추가 */
+  #cta header h2 {
+    margin-bottom: 1.5em;
   }
 
-  #cta iframe {
-    width: 100%;
-    margin-bottom: 50px;
+  #cta .cta-block {
+    margin-bottom: 2em;
+  }
+
+  #cta .logo {
+    width: 220px;
+  }
+
+  #cta .logo2 {
+    width: 120px;
   }
 }
 
