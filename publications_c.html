@@ -178,26 +178,17 @@ permalink: /publications_c/
       const start = new Date(dateStr.replace(/\./g, '-'));
       const end = new Date(endStr.replace(/\./g, '-'));
       const year = start.getFullYear();
-      const startMonth = start.getMonth() + 1;
-      const startDate = start.getDate();
-      const endDate = end.getDate();
+      const startMonth = String(start.getMonth() + 1).padStart(2, '0');
+      const startDate = String(start.getDate()).padStart(2, '0');
+      const endDate = String(end.getDate()).padStart(2, '0');
       const sameDay =
         start.getFullYear() === end.getFullYear() &&
         start.getMonth() === end.getMonth() &&
         start.getDate() === end.getDate();
 
-      const month = MONTHS[startMonth];
       return sameDay
-        ? `${month} ${startDate}, ${year}`
-        : `${month} ${startDate}-${endDate}, ${year}`;
-    } catch {
-      return '';
-    }
-  }
-
-  function extractYear(dateStr) {
-    try {
-      return new Date(dateStr.replace(/\./g, '-')).getFullYear();
+        ? `${year}.${startMonth}.${startDate}`
+        : `${year}.${startMonth}.${startDate}-${endDate}`;
     } catch {
       return '';
     }
@@ -220,18 +211,16 @@ permalink: /publications_c/
         : entry.place_eng?.trim();
     const duration =
       entry.date && entry.end_date
-        ? formatDateRange(entry.date, entry.end_date, country)
+        ? formatDateRange(entry.date, entry.end_date)
         : '';
-    const year = extractYear(entry.date);
 
     let result = '';
     if (authors) result += `${authors}. `;
     if (title) result += `${title}. `;
     if (conf) result += `${conf}. `;
-    if (duration) result += `${duration}; `;
-    if (place) result += `${place}; `;
-    if (year) result += `${year}.`;
-    return result.trim().replace(/;+$/, '');
+    const tail = [duration, place].filter(Boolean).join('; ');
+    if (tail) result += `${tail}.`;
+    return result.trim();
   }
 
   document.addEventListener('DOMContentLoaded', () => {
