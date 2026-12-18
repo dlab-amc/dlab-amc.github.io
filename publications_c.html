@@ -173,7 +173,7 @@ permalink: /publications_c/
       : str;
   }
 
-  function formatDateRange(dateStr, endStr, country) {
+  function formatDateRange(dateStr, endStr) {
     try {
       const start = new Date(dateStr.replace(/\./g, '-'));
       const end = new Date(endStr.replace(/\./g, '-'));
@@ -185,12 +185,6 @@ permalink: /publications_c/
         start.getFullYear() === end.getFullYear() &&
         start.getMonth() === end.getMonth() &&
         start.getDate() === end.getDate();
-
-      if (country === 'Domestic') {
-        return sameDay
-          ? `${year}. ${startMonth}. ${startDate}`
-          : `${year}. ${startMonth}. ${startDate}-${endDate}`;
-      }
 
       const month = MONTHS[startMonth];
       return sameDay
