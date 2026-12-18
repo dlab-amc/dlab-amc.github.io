@@ -188,8 +188,8 @@ permalink: /publications_c/
 
       const month = MONTHS[startMonth];
       return sameDay
-        ? `${year} ${month} ${startDate}`
-        : `${year} ${month} ${startDate}-${endDate}`;
+        ? `${month} ${startDate}, ${year}`
+        : `${month} ${startDate}-${endDate}, ${year}`;
     } catch {
       return '';
     }
