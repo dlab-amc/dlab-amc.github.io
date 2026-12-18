@@ -5,7 +5,7 @@ member:
   name_eng: 'Jaewook Jin'
   degree: 'M.S.'
   profile_image: '/data/members/images/members/profile_image-1760920174001-120489742.jpg'
-  hover_image: '/images/members/egg_진재욱.jpeg'
+  hover_image: '/data/members/images/members/hover_image-1797581295511-836695857.JPG'
   role: 'Ph.D. Course'
   profile_description: |
     Research Areas : Biosignal analysis, Biomedical engineering

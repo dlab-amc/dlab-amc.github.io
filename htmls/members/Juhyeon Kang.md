@@ -20,7 +20,7 @@ member:
     <!-- b584ca98-76ad-4961-9dad-29177bf62b06 -->
     - Kang J, Shin H. Self-Supervised Learning for Photoplethysmography Signal Quality Assessment: Model Development and Multi-Dataset External Validation. The 13th IFMBE Asian Pacific Conference on Medical & Biological Engineering. 2026 Nov 4-7; EXCO, Daegu, Republic of Korea; 2026.
     <!-- cf6d5d35-2e1e-4da2-b398-2f836075d1cf -->
-    - 강주현, 신항식. Self-Supervised Learning for Photoplethysmography Signal Quality Assessment: Model Development and Multi-Dataset External Validation. 울산대학교 종합학술대회. 2026. 12. 9-9; 서울아산병원; 2026.
+    - 강주현, 신항식. Self-Supervised Learning for Photoplethysmography Signal Quality Assessment: Model Development and Multi-Dataset External Validation. 울산대학교 종합학술대회. 2026. 12. 9; 서울아산병원; 2026.
     ## Award
     
     <!-- d6cfd18f-83ec-444e-a8cb-1ff5514ab9f2 -->

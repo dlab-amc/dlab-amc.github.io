@@ -76,4 +76,8 @@ member:
     ## Journal
     <!-- 142f4b08-eec9-4fd5-bde8-fd939e43632a -->
     - Han Y, Ryu G, Kim Y, Shin H. Polysomnography harmonization schemes: A multi-institutional sleep research resource. PLOS one. 2026 Nov; 21(11):e0361116; IF:2.8@2025JIF; RS-2023-00215716, RS-2026-25504160, RS-2024-00423853.
+    
+    ## Patent
+    <!-- f6aadd49-9322-4e23-a43e-54cc70e12a3b -->
+    - 신항식, 한유진, 이연진, 김영돈, 류가연. 생체신호를 분석하는 알고리즘의 성능 평가에 이용되는 평가 데이터셋을 구성하는 방법 및 장치. 2026. 11. 17.
 --- 

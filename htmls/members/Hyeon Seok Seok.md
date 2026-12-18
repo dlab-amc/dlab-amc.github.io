@@ -44,4 +44,8 @@ member:
     2.  2023.04-2027.12 (On-going): Research Student, Development and Validation of M3DT for Electroceuticals and Wearable Bio-Signal Medical Device, Ministry of Food and Drug Safety, South Korea
     3.  2022.04-2025.12 (On-going): Research Student, Development of AI Software as a Medical Device for Management of Full-Cycle of Atrial Fibrillation Based on Cardiac Digital Twin, Korea Government Skills and Techniques (the Ministry of Science and ICT, the Ministry of Trade, the Ministry of Health & Welfare, the Ministry of Food and Drug Safety), South Korea
     4.  2021.04-2023.12 (On-going): Research Student, Development, Optimization, and Clinical Verification of Software for Early Diagnosis and Prognosis of Atrial Fibrillation Integrating Gene, Electrocardiogram, and Clinical Information Based on Artificial Intelligence, Ministry of Health and Welfare (MOHW), South Korea
+    
+    ## Conference
+    <!-- 6ad94024-ae39-48f9-bd09-fccde79f3418 -->
+    - 석현석, 류가연, 신항식, 최재문, 최병문. Development of an artificial intelligence model for both intra- and post- operative pain assessment. 2023 대한마취약리학회 학술대회. 2023. 4. 15; 서울; 2023.
 --- 
