@@ -30,6 +30,8 @@ member:
     - Kim M, Lee G, Choi YE. Medical Vision-Language Models for Preoperative Prediction of Lymph Node Metastasis in Intrahepatic Cholangiocarcinoma. The 13th IFMBE Asian Pacific Conference on Medical & Biological Engineering. 2026 Nov 4-7; EXCO, Daegu, Republic of Korea; 2026.
     <!-- a54b1fa9-119d-4ff0-8d43-ae8b3fa72c15 -->
     - Choi Y, Kim M, You J, Park K, Kim H, Yu S, Shin S, Shin H, Kim S, Lee W, Chun S. Artificial Intelligence Enables Automated Error Detection in Routine Clinical Chemistry Across Multiple Centers. LMCE 2026. 2026 Oct 21-23; Grand Walkerhill Seoul; 2026.
+    <!-- d41eb8d7-5e47-410c-a98b-0c6517383460 -->
+    - 김민소, 이건, 최예은, 이우형, 홍광표, 신항식. Medical Vision-Language Models for Preoperative Prediction of Lymph Node Metastasis in Intrahepatic Cholangiocarcinoma. 울산대학교 종합학술대회. 2026. 12. 9; 서울아산병원; 2026.
     ## Award
     
     <!-- 34089715-f049-42ae-a9da-1225439e002a -->
