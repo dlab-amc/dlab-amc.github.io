@@ -24,6 +24,8 @@ member:
     
     <!-- 142f4b08-eec9-4fd5-bde8-fd939e43632a -->
     - Han Y, Ryu G, Kim Y, Shin H. Polysomnography harmonization schemes: A multi-institutional sleep research resource. PLOS one. 2026 Nov; 21(11):e0361116; IF:2.8@2025JIF; RS-2023-00215716, RS-2026-25504160, RS-2024-00423853.
+    <!-- a580b432-c64e-45ba-aa66-8b9d12aa231f -->
+    - Han Y, Jeong I, Won D, Moon D, Jwa E, Shin H. Aetiological Transition and Survival After Liver Transplantation: A 25-Year Cohort Study. Journal of Transplantation. 2026 Dec; 2026(1):9554603; IF:1.5@2025JIF; RS-2020-KH088723, RS-2024-00423853.
     ## Conference
     
     <!-- e428df87-b2b6-49b4-9d24-ac5b4fdfeb4a -->
